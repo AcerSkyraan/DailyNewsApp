@@ -1,0 +1,186 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.alpha.dailynewsapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="28"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:6:5-67
+11-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:6:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:7:5-79
+12-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:7:22-76
+13
+14    <permission
+14-->[androidx.core:core:1.17.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/1affbb4bbeae9eb181dfe046f5e2e9fa/transformed/core-1.17.0/AndroidManifest.xml:22:5-24:47
+15        android:name="com.alpha.dailynewsapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.17.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/1affbb4bbeae9eb181dfe046f5e2e9fa/transformed/core-1.17.0/AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.17.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/1affbb4bbeae9eb181dfe046f5e2e9fa/transformed/core-1.17.0/AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.alpha.dailynewsapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.17.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/1affbb4bbeae9eb181dfe046f5e2e9fa/transformed/core-1.17.0/AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.17.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/1affbb4bbeae9eb181dfe046f5e2e9fa/transformed/core-1.17.0/AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:10:5-31:19
+21        android:name="com.alpha.dailynewsapp.App"
+21-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:11:9-28
+22        android:allowBackup="true"
+22-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:12:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.17.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/1affbb4bbeae9eb181dfe046f5e2e9fa/transformed/core-1.17.0/AndroidManifest.xml:28:18-86
+24        android:dataExtractionRules="@xml/data_extraction_rules"
+24-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:13:9-65
+25        android:debuggable="true"
+26        android:extractNativeLibs="false"
+27        android:fullBackupContent="@xml/backup_rules"
+27-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:14:9-54
+28        android:icon="@mipmap/ic_launcher"
+28-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:15:9-43
+29        android:label="@string/app_name"
+29-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:16:9-41
+30        android:roundIcon="@mipmap/ic_launcher_round"
+30-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:17:9-54
+31        android:supportsRtl="true"
+31-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:18:9-35
+32        android:testOnly="true"
+33        android:theme="@style/Theme.DailyNewsApp" >
+33-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:19:9-50
+34        <activity
+34-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:20:9-30:20
+35            android:name="com.alpha.dailynewsapp.MainActivity"
+35-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:21:13-41
+36            android:exported="true"
+36-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:22:13-36
+37            android:label="@string/app_name"
+37-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:23:13-45
+38            android:theme="@style/Theme.DailyNewsApp" >
+38-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:24:13-54
+39            <intent-filter>
+39-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:25:13-29:29
+40                <action android:name="android.intent.action.MAIN" />
+40-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:26:17-69
+40-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:26:25-66
+41
+42                <category android:name="android.intent.category.LAUNCHER" />
+42-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:28:17-77
+42-->/Users/albertjohnson/Downloads/DailyNewsApp/app/src/main/AndroidManifest.xml:28:27-74
+43            </intent-filter>
+44        </activity>
+45
+46        <service
+46-->[androidx.room:room-runtime-android:2.8.4] /Users/albertjohnson/.gradle/caches/8.13/transforms/7173e16a6cdbfb62d5c25176ef651369/transformed/room-runtime/AndroidManifest.xml:24:9-28:63
+47            android:name="androidx.room.MultiInstanceInvalidationService"
+47-->[androidx.room:room-runtime-android:2.8.4] /Users/albertjohnson/.gradle/caches/8.13/transforms/7173e16a6cdbfb62d5c25176ef651369/transformed/room-runtime/AndroidManifest.xml:25:13-74
+48            android:directBootAware="true"
+48-->[androidx.room:room-runtime-android:2.8.4] /Users/albertjohnson/.gradle/caches/8.13/transforms/7173e16a6cdbfb62d5c25176ef651369/transformed/room-runtime/AndroidManifest.xml:26:13-43
+49            android:exported="false" />
+49-->[androidx.room:room-runtime-android:2.8.4] /Users/albertjohnson/.gradle/caches/8.13/transforms/7173e16a6cdbfb62d5c25176ef651369/transformed/room-runtime/AndroidManifest.xml:27:13-37
+50
+51        <uses-library
+51-->[androidx.window:window:1.5.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/74af12eb7ad0f2b7f6f26a38820d5788/transformed/window-1.5.0/AndroidManifest.xml:23:9-25:40
+52            android:name="androidx.window.extensions"
+52-->[androidx.window:window:1.5.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/74af12eb7ad0f2b7f6f26a38820d5788/transformed/window-1.5.0/AndroidManifest.xml:24:13-54
+53            android:required="false" />
+53-->[androidx.window:window:1.5.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/74af12eb7ad0f2b7f6f26a38820d5788/transformed/window-1.5.0/AndroidManifest.xml:25:13-37
+54        <uses-library
+54-->[androidx.window:window:1.5.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/74af12eb7ad0f2b7f6f26a38820d5788/transformed/window-1.5.0/AndroidManifest.xml:26:9-28:40
+55            android:name="androidx.window.sidecar"
+55-->[androidx.window:window:1.5.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/74af12eb7ad0f2b7f6f26a38820d5788/transformed/window-1.5.0/AndroidManifest.xml:27:13-51
+56            android:required="false" />
+56-->[androidx.window:window:1.5.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/74af12eb7ad0f2b7f6f26a38820d5788/transformed/window-1.5.0/AndroidManifest.xml:28:13-37
+57
+58        <provider
+58-->[androidx.emoji2:emoji2:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/074daf330e0156a633f70b4c7a590ccf/transformed/emoji2-1.4.0/AndroidManifest.xml:24:9-32:20
+59            android:name="androidx.startup.InitializationProvider"
+59-->[androidx.emoji2:emoji2:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/074daf330e0156a633f70b4c7a590ccf/transformed/emoji2-1.4.0/AndroidManifest.xml:25:13-67
+60            android:authorities="com.alpha.dailynewsapp.androidx-startup"
+60-->[androidx.emoji2:emoji2:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/074daf330e0156a633f70b4c7a590ccf/transformed/emoji2-1.4.0/AndroidManifest.xml:26:13-68
+61            android:exported="false" >
+61-->[androidx.emoji2:emoji2:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/074daf330e0156a633f70b4c7a590ccf/transformed/emoji2-1.4.0/AndroidManifest.xml:27:13-37
+62            <meta-data
+62-->[androidx.emoji2:emoji2:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/074daf330e0156a633f70b4c7a590ccf/transformed/emoji2-1.4.0/AndroidManifest.xml:29:13-31:52
+63                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+63-->[androidx.emoji2:emoji2:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/074daf330e0156a633f70b4c7a590ccf/transformed/emoji2-1.4.0/AndroidManifest.xml:30:17-75
+64                android:value="androidx.startup" />
+64-->[androidx.emoji2:emoji2:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/074daf330e0156a633f70b4c7a590ccf/transformed/emoji2-1.4.0/AndroidManifest.xml:31:17-49
+65            <meta-data
+65-->[androidx.lifecycle:lifecycle-process:2.10.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/8ee37f789b189ccff61bcd3f4c9b3342/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:29:13-31:52
+66                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+66-->[androidx.lifecycle:lifecycle-process:2.10.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/8ee37f789b189ccff61bcd3f4c9b3342/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:30:17-78
+67                android:value="androidx.startup" />
+67-->[androidx.lifecycle:lifecycle-process:2.10.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/8ee37f789b189ccff61bcd3f4c9b3342/transformed/lifecycle-process-2.10.0/AndroidManifest.xml:31:17-49
+68            <meta-data
+68-->[com.squareup.okhttp3:okhttp-android:5.3.2] /Users/albertjohnson/.gradle/caches/8.13/transforms/e9860d5bd5572d13361dda1174101585/transformed/okhttp-release/AndroidManifest.xml:16:13-18:52
+69                android:name="okhttp3.internal.platform.PlatformInitializer"
+69-->[com.squareup.okhttp3:okhttp-android:5.3.2] /Users/albertjohnson/.gradle/caches/8.13/transforms/e9860d5bd5572d13361dda1174101585/transformed/okhttp-release/AndroidManifest.xml:17:17-77
+70                android:value="androidx.startup" />
+70-->[com.squareup.okhttp3:okhttp-android:5.3.2] /Users/albertjohnson/.gradle/caches/8.13/transforms/e9860d5bd5572d13361dda1174101585/transformed/okhttp-release/AndroidManifest.xml:18:17-49
+71            <meta-data
+71-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+72                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+72-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+73                android:value="androidx.startup" />
+73-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+74        </provider>
+75
+76        <activity
+76-->[androidx.compose.ui:ui-tooling-android:1.10.2] /Users/albertjohnson/.gradle/caches/8.13/transforms/5f9bc76c497169f45e9226f2ca8697b1/transformed/ui-tooling/AndroidManifest.xml:23:9-25:39
+77            android:name="androidx.compose.ui.tooling.PreviewActivity"
+77-->[androidx.compose.ui:ui-tooling-android:1.10.2] /Users/albertjohnson/.gradle/caches/8.13/transforms/5f9bc76c497169f45e9226f2ca8697b1/transformed/ui-tooling/AndroidManifest.xml:24:13-71
+78            android:exported="true" />
+78-->[androidx.compose.ui:ui-tooling-android:1.10.2] /Users/albertjohnson/.gradle/caches/8.13/transforms/5f9bc76c497169f45e9226f2ca8697b1/transformed/ui-tooling/AndroidManifest.xml:25:13-36
+79        <activity
+79-->[androidx.compose.ui:ui-test-manifest:1.10.2] /Users/albertjohnson/.gradle/caches/8.13/transforms/e09c6aa6040f583397815497b4c7b458/transformed/ui-test-manifest-1.10.2/AndroidManifest.xml:23:9-26:79
+80            android:name="androidx.activity.ComponentActivity"
+80-->[androidx.compose.ui:ui-test-manifest:1.10.2] /Users/albertjohnson/.gradle/caches/8.13/transforms/e09c6aa6040f583397815497b4c7b458/transformed/ui-test-manifest-1.10.2/AndroidManifest.xml:24:13-63
+81            android:exported="true"
+81-->[androidx.compose.ui:ui-test-manifest:1.10.2] /Users/albertjohnson/.gradle/caches/8.13/transforms/e09c6aa6040f583397815497b4c7b458/transformed/ui-test-manifest-1.10.2/AndroidManifest.xml:25:13-36
+82            android:theme="@android:style/Theme.Material.Light.NoActionBar" />
+82-->[androidx.compose.ui:ui-test-manifest:1.10.2] /Users/albertjohnson/.gradle/caches/8.13/transforms/e09c6aa6040f583397815497b4c7b458/transformed/ui-test-manifest-1.10.2/AndroidManifest.xml:26:13-76
+83
+84        <receiver
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+85            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+86            android:directBootAware="false"
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+87            android:enabled="true"
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+88            android:exported="true"
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+89            android:permission="android.permission.DUMP" >
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+91                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+94                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+97                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+100                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/albertjohnson/.gradle/caches/8.13/transforms/fb37205717e8d5b040cc4e4c3c9b2d96/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+101            </intent-filter>
+102        </receiver>
+103    </application>
+104
+105</manifest>
